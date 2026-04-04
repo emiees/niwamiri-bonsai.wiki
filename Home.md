@@ -17,7 +17,7 @@
 
 NiwaMirî es una aplicación web pensada para estudiantes de bonsái. Te permite llevar un registro completo de tus árboles: cuidados realizados, fotos de evolución, notas de clase y mucho más — todo desde el celular o la computadora, sin necesidad de crear una cuenta.
 
-El nombre viene del japonés *niwa* (jardín/árbol) y del guaraní *mirî* (pequeño): **árbol pequeño del jardín**.
+El nombre viene del japonés *niwa* (jardín/árbol) y del guaraní *mirî* (pequeño): **Jardín pequeño**.
 
 ---
 
