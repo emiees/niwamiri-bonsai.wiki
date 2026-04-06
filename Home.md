@@ -53,4 +53,6 @@ El nombre viene del japonés *niwa* (jardín/árbol) y del guaraní *mirî* (peq
 
 ## Primeros pasos
 
+📲 Accedé a la app desde [acá](https://emiees.github.io/niwamiri-bonsai/#/)
+
 ¿Es tu primera vez? Leé la **[Guía de usuario](Guía-de-Usuario)** para configurar la app y agregar tu primer árbol paso a paso.
