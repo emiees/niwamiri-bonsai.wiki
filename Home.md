@@ -7,7 +7,7 @@
 
   ---
 
-  [📖 Guía de usuario](Guía-de-Usuario) · [💾 Backup y datos](Backup-y-Datos)
+  [📖 Guía de usuario](Guía-de-Usuario) · [💾 Backup y datos](Backup-y-Datos) · [📋 Changelog](Changelog)
 
 </div>
 

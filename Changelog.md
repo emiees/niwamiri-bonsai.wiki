@@ -1,0 +1,122 @@
+# Changelog
+
+Historial de versiones de NiwaMirî.
+
+---
+
+## v1.4.0 — 14 de abril de 2026
+
+### Galería
+- **Zoom con botones**: botones `+` y `−` flotantes sobre la imagen en el lightbox. Rango 1× a 4× en pasos de 0.5×. Se resetea al cambiar de foto o cerrar.
+- **Paneo al hacer zoom**: con el dedo (o mouse) podés arrastrar la imagen ampliada para ver cualquier detalle.
+- **Botones siempre visibles** (fix): en fotos de relación de aspecto muy alta (retrato extremo), los botones "Portada" y "Eliminar" ahora están anclados al fondo de la pantalla y no se pierden fuera del viewport.
+- **Confirmación al eliminar**: tocar "Eliminar" muestra un paso intermedio con "Cancelar" / "¿Eliminar?". Evita borrados accidentales.
+
+### Inventario — Filtros
+- **Nombre común en filtros rápidos**: los chips de especie muestran el nombre común si está cargado (ej. "Olmo chino" en lugar de "Ulmus parvifolia").
+- **Panel de filtros avanzados**: nuevo botón junto a la barra de búsqueda que abre un sheet con cinco filtros:
+  - Estado (multi-selección por chips)
+  - Estilo bonsái (multi-selección por chips)
+  - Tamaño (multi-selección por chips)
+  - Edad del árbol — slider de rango dual (mínimo/máximo), calculado sobre los datos de la colección
+  - Antigüedad desde adquisición — slider de rango dual, calculado sobre los datos de la colección
+- Los filtros avanzados actúan primero; búsqueda de texto y filtros rápidos de especie/labels se aplican sobre el subconjunto resultante.
+- El botón se convierte en `✕` con badge numérico cuando hay filtros activos. Un toque limpia todo.
+
+---
+
+## v1.3.0 — 6 de abril de 2026
+
+### Header global
+- Emoji de estación del año visible en todas las pantallas (excepto Ajustes).
+- Chip de pendientes en el header: rojo pulsante si hay eventos vencidos, naranja si hay eventos de hoy, gris si son todos futuros. Al tocarlo muestra un mini-sheet con la lista y permite navegar al Calendario.
+
+### Pantalla de bienvenida
+- Logo + saludo estacional como titular con tagline.
+- Alerta de backup más visible: texto en negrita con animación pulsante si nunca se realizó un backup.
+
+### Inventario
+- Filtros de etiquetas en segunda fila separada (solo si el usuario tiene labels definidos).
+
+### Ajustes
+- Sección "Acerca de" reorganizada: link a repositorio GitHub, datos de desarrollador consolidados.
+
+### Fixes
+- Android Chrome: inputs de foto separados para cámara y galería cuando se usan múltiples archivos.
+
+---
+
+## v1.2.0 — 5 de abril de 2026
+
+### Galería
+- Orden de fotos dentro de grupos mensuales corregido (desempate por fecha de creación).
+- Hora EXIF visible bajo la fecha en el lightbox.
+- Edición de fecha y hora directamente desde el lightbox.
+- Navegación entre fotos con flechas y contador de posición.
+- Descripción editable por foto.
+
+### Asistente IA
+- Respuestas del asistente renderizadas en Markdown (negrita, listas, código, etc.).
+
+### Cuidados
+- Registro de cuidado vinculado a evento de calendario: tocar el evento en el Calendario lleva al detalle del cuidado.
+
+### Fixes de fecha (timezone UTC vs UTC-3)
+- Fechas de toda la app corregidas para evitar el desfase de un día en Argentina y zonas UTC−.
+- Backup: nombre de archivo con fecha local correcta.
+- Antigüedad del árbol: cálculo corregido.
+
+### Backup
+- Fix en Android: MIME type corregido para que el sheet nativo de compartir lo acepte.
+
+### Notas de clase
+- Contador en ficha de árbol incluye correctamente notas de la misma especie de otros ejemplares.
+- Badge "este árbol" / "otro ejemplar" corregido al ver notas desde distintos árboles.
+
+---
+
+## v1.1.0 — 4 de abril de 2026
+
+### Calendario
+- Vista lista con sección "Vencidos" diferenciada (borde rojo + badge).
+- Fix de eventos de recordatorio duplicados al editar un cuidado.
+- Nuevo recordatorio toma la fecha del día seleccionado en el calendario como valor por defecto.
+- Eventos de tipo "followup-reminder" ahora son editables desde el calendario.
+- Sheet de nuevo evento ya no quedaba detrás del BottomNav.
+
+### Galería
+- Subida de múltiples fotos simultáneas desde la galería del dispositivo.
+- Lectura de fecha EXIF al subir: el campo de fecha se pre-rellena automáticamente.
+
+### Registro de cuidados
+- Fix: fecha registrada correspondía a un día antes del seleccionado (problema timezone).
+
+### UI global — fixes iOS
+- Botón de cerrar lightbox de Galería ya no queda detrás del Dynamic Island.
+- Inputs de fecha con ancho correcto en iOS Safari.
+- Zoom automático al enfocar campos de texto desactivado en iOS Safari.
+- Mensajes de error largos ya no desbordan su contenedor.
+- Sheet de agregar árbol ya no quedaba oculto detrás del BottomNav.
+
+---
+
+## v1.0.0 — 26 de marzo de 2026
+
+Primera versión pública con todos los módulos completos:
+
+| Módulo | Descripción |
+|---|---|
+| M1 Onboarding | Wizard de configuración inicial (proveedor IA + API key) |
+| M2 Inventario | Grilla/lista de árboles con búsqueda y filtros |
+| M3 Detalle | Ficha completa del árbol, edición inline |
+| M4 Cuidados | 14 tipos de cuidado, fotos, sugerencia IA, recordatorio |
+| M5 Galería | Timeline por mes, lightbox, portada |
+| M6 Notas de clase | Notas vinculadas a especie/árbol, búsqueda |
+| M7 Ficha de especie | Ficha técnica generada por IA o manual |
+| M8 Asistente IA | Chat por árbol con contexto de cuidados |
+| M9 Calendario | Vista mes + lista, eventos por color |
+| M10 Identificar | Cámara/foto → IA → especie + confianza |
+| M11 Backup | Export/import ZIP (JSON + fotos) |
+| M12 Ajustes | Tema, idioma, hemisferio, proveedor IA |
+| M13 Bitácora | Notas libres con fotos y tags |
+| M14 Asistente General | Chat IA con contexto de toda la colección |
