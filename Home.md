@@ -26,7 +26,7 @@ El nombre viene del japonés *niwa* (jardín/árbol) y del guaraní *mirî* (peq
 | Función | Descripción |
 |---|---|
 | 🌳 **Inventario** | Registrá todos tus árboles con foto, especie, estilo y estado |
-| ✂️ **Registro de cuidados** | Anotá podas, trasplantes, alambrados y 14 tipos de cuidado más |
+| ✂️ **Registro de cuidados** | Registrá 14 tipos con detalles, carga masiva e historial con filtros |
 | 📸 **Galería** | Seguí la evolución visual de cada árbol con fotos organizadas por fecha |
 | 📝 **Notas de clase** | Guardá las enseñanzas del maestro vinculadas a cada especie o árbol |
 | 🤖 **Asistente IA** | Consultá dudas sobre tu árbol con inteligencia artificial contextualizada |

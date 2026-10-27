@@ -65,23 +65,40 @@ Tocá cualquier árbol en el inventario para ver su ficha completa. Desde ahí p
 
 ---
 
-## 4. Registrar un cuidado
+## 4. Registrar y consultar cuidados
 
-Es la función que más vas a usar. Desde el detalle de un árbol:
+### Un árbol
 
-1. Presioná **Registrar cuidado**
-2. Elegí el **tipo de cuidado** (hay 14 opciones):
+Desde el detalle de un árbol, abrí **Registrar cuidado** o el botón **+** de su historial:
 
-   > Poda de ramas · Poda de raíces · Alambrado · Desolambrado · Trasplante · Riego · Fertilización · Tratamiento fitosanitario · Pinzado · Defoliación · Injerto · Estilización · Mantenimiento · Otro
+1. Elegí el **tipo** y la **fecha**. Hay 14 tipos: Riego, Fertilización, Poda de mantenimiento, Poda estructural, Alambrado, Retiro de alambre, Trasplante, Poda de raíces, Defoliación, Tratamiento de plagas, Jin / Shari, Reubicación, Observación y Otro.
+2. Completá los **Detalles del cuidado** que quieras conservar. Son opcionales y cambian según el tipo: producto, dosis/unidad, método, varios calibres y zonas de alambre, entre otros. Podés elegir nombres de productos usados anteriormente; la dosis se carga para esta intervención.
+3. Elegí la **condición** del árbol (Bien / Regular / Con problemas) y escribí observaciones si corresponde.
+4. Agregá fotos desde cámara o galería si querés.
+5. Opcionalmente creá un recordatorio con fecha y descripción. En el registro individual, **Sugerir con IA** ofrece una propuesta editable si configuraste una clave. En alambrado podés usar la fecha prevista de revisión para crear un único seguimiento.
+6. Guardá.
 
-3. Elegí la **fecha**
-4. Indicá la **condición** del árbol antes del cuidado (Excelente / Buena / Regular / Mala)
-5. Completá los campos específicos según el tipo de cuidado
-6. Opcionalmente adjuntá **fotos** del antes/durante/después
-7. Presioná **Sugerencia IA** para que la IA te proponga un recordatorio de seguimiento
-8. Guardá
+Las cantidades requieren unidad; se acepta coma decimal. La aplicación registra la intervención y no calcula dosis. Los cuidados antiguos pueden seguir sin detalles.
 
-> 📷 *Captura: formulario de registro de cuidado — próximamente*
+### Varios árboles al mismo tiempo
+
+En **Colección → + → Registrar cuidados**:
+
+1. **Seleccioná árboles.** Buscá por nombre/especie o filtrá por especies y etiquetas. «Seleccionar visibles» agrega los resultados mostrados; el contador permite ver toda la selección. Cambiar filtros conserva los seleccionados. Podés incluir donados y muertos si necesitás registrar cuidados históricos.
+2. **Completá el cuidado común.** Tipo, fecha, producto/dosis y demás detalles se aplican a todos. Para condición y observaciones elegí **Iguales para todos** o **Por árbol**. En este último modo podés **Aplicar a todos** y ajustar excepciones. Cada árbol necesita una condición explícita.
+3. **Revisá y guardá.** Verificá datos y destinatarios y presioná **Guardar en N árboles**. Podés volver a editar antes de confirmar.
+
+El seguimiento masivo es manual. Las fotos se agregan después desde cada cuidado. Cada árbol recibe un registro independiente: al editar o eliminar uno no se modifican los demás. Si falla el guardado, se revierte toda la carga y se conserva el borrador mientras permanezcas en ese flujo.
+
+### Historial, filtros, edición y eliminación
+
+**Ver todos** en Cuidados abre el historial completo del árbol. Desde ahí podés buscar por tipo, condición, observaciones o detalles (por ejemplo, producto o calibre), agregar, editar o eliminar con confirmación.
+
+El botón de filtros permite combinar **varios tipos**, **últimos 7/30/90 días o rango de fechas**, y **con/sin fotos vinculadas al cuidado**. Las fechas incluyen ambos días completos. El listado indica cuántos cuidados coinciden y conserva búsqueda/filtros al editar y volver. **Limpiar filtros** conserva la búsqueda; **Limpiar búsqueda** borra solo el texto.
+
+Editar conserva las fotos y notas vinculadas y actualiza el calendario. Eliminar quita el cuidado y sus eventos asociados; las fotos y notas permanecen en el árbol sin el vínculo al cuidado eliminado.
+
+Estas mejoras se incluyen en **v1.5.0** y continúan en revisión hasta la confirmación del usuario.
 
 ---
 
@@ -145,7 +162,7 @@ El calendario muestra todos tus cuidados registrados y recordatorios en una vist
 
 - Los eventos tienen **colores por tipo** de cuidado
 - Podés agregar **recordatorios manuales** desde el botón ＋
-- La IA puede sugerir recordatorios automáticamente al registrar un cuidado
+- En un cuidado individual podés pedir una sugerencia de recordatorio con el botón **Sugerir con IA**; en la carga masiva el seguimiento es manual
 
 ---
 
