@@ -38,6 +38,12 @@ Pegá tu clave de API y presioná **Verificar**. Si es válida, ya estás listo.
 
 ---
 
+### Novedades y bienvenida
+
+Cuando cambia la versión instalada, aparece primero un modal con las novedades. Pulsá **Continuar** para reconocer esa versión y abrir la bienvenida habitual. Las novedades esperan tu acción; no se cierran automáticamente ni vuelven a aparecer en esa versión en el mismo dispositivo/navegador. Si borrás sus datos o abrís la app en otro dispositivo, se muestran nuevamente una vez.
+
+La bienvenida conserva el resumen de colección, pendientes y aviso de backup. Su temporizador empieza en ese paso y se suspende si hay aviso de backup.
+
 ## 2. Agregar tu primer árbol
 
 1. En la pantalla de inicio (Inventario), presioná el botón **＋** (esquina inferior derecha)
@@ -48,6 +54,10 @@ Pegá tu clave de API y presioná **Verificar**. Si es válida, ya estás listo.
    - **Estado** — En desarrollo, En refinamiento, En exhibición
 3. Opcionalmente agregá una **foto principal**
 4. Guardá — tu árbol ya aparece en el inventario
+
+### Mostrar árboles fallecidos
+
+**Mi Colección** oculta los árboles con estado Fallecido por defecto, tanto en grilla como en lista. Abrí los filtros avanzados, marcá **Mostrar árboles fallecidos** y aplicá. La opción se combina con los demás filtros; elegir el estado Fallecido también la activa. Al desmarcarla o limpiar los filtros vuelven a ocultarse. Los registros y sus historiales se conservan.
 
 > 📷 *Captura: pantalla de inventario con un árbol agregado — próximamente*
 
@@ -78,7 +88,9 @@ Desde el detalle de un árbol, abrí **Registrar cuidado** o el botón **+** de 
 5. Opcionalmente creá un recordatorio con fecha y descripción. En el registro individual, **Sugerir con IA** ofrece una propuesta editable si configuraste una clave. En alambrado podés usar la fecha prevista de revisión para crear un único seguimiento.
 6. Guardá.
 
-Las cantidades requieren unidad; se acepta coma decimal. La aplicación registra la intervención y no calcula dosis. Los cuidados antiguos pueden seguir sin detalles.
+En fertilización podés guardar solo el producto: la dosis y la cantidad aplicada son opcionales. Si ingresás una dosis, elegí su unidad en el selector; **Otra unidad** permite escribir una propia. Se acepta coma decimal. Una concentración como ml/L o g/L puede acompañarse de la cantidad de preparado aplicada por árbol, también opcional. La aplicación registra la intervención y no calcula dosis. Los cuidados antiguos pueden seguir sin detalles.
+
+**Quitar recordatorio** limpia fecha y descripción sin alterar el cuidado. Si completás un seguimiento, debe tener ambos campos antes de guardar.
 
 ### Varios árboles al mismo tiempo
 
@@ -88,7 +100,7 @@ En **Colección → + → Registrar cuidados**:
 2. **Completá el cuidado común.** Tipo, fecha, producto/dosis y demás detalles se aplican a todos. Para condición y observaciones elegí **Iguales para todos** o **Por árbol**. En este último modo podés **Aplicar a todos** y ajustar excepciones. Cada árbol necesita una condición explícita.
 3. **Revisá y guardá.** Verificá datos y destinatarios y presioná **Guardar en N árboles**. Podés volver a editar antes de confirmar.
 
-El seguimiento masivo es manual. Las fotos se agregan después desde cada cuidado. Cada árbol recibe un registro independiente: al editar o eliminar uno no se modifican los demás. Si falla el guardado, se revierte toda la carga y se conserva el borrador mientras permanezcas en ese flujo.
+El seguimiento masivo admite carga manual o **Sugerir con IA** si tenés una clave configurada. Se hace una consulta por acción considerando todos los árboles seleccionados; la propuesta común es editable y cada árbol recibe su propio recordatorio al guardar. También podés usar **Quitar recordatorio** para limpiar fecha y descripción. Las fotos se agregan después desde cada cuidado. Cada árbol recibe un registro independiente: al editar o eliminar uno no se modifican los demás. Si falla el guardado, se revierte toda la carga y se conserva el borrador mientras permanezcas en ese flujo.
 
 ### Historial, filtros, edición y eliminación
 
@@ -98,7 +110,7 @@ El botón de filtros permite combinar **varios tipos**, **últimos 7/30/90 días
 
 Editar conserva las fotos y notas vinculadas y actualiza el calendario. Eliminar quita el cuidado y sus eventos asociados; las fotos y notas permanecen en el árbol sin el vínculo al cuidado eliminado.
 
-Estas mejoras se incluyen en **v1.5.0** y continúan en revisión hasta la confirmación del usuario.
+El historial completo, los filtros, los detalles por tipo y la carga masiva de **v1.5.0** fueron confirmados por el usuario. Los ajustes de **v1.6.0** siguen en revisión hasta su prueba y confirmación.
 
 ---
 
@@ -162,7 +174,7 @@ El calendario muestra todos tus cuidados registrados y recordatorios en una vist
 
 - Los eventos tienen **colores por tipo** de cuidado
 - Podés agregar **recordatorios manuales** desde el botón ＋
-- En un cuidado individual podés pedir una sugerencia de recordatorio con el botón **Sugerir con IA**; en la carga masiva el seguimiento es manual
+- En cuidados individuales y masivos podés pedir una propuesta editable con **Sugerir con IA**; en masivos es común para los árboles seleccionados y se guarda como un recordatorio independiente en cada uno
 
 ---
 

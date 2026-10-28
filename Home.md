@@ -51,6 +51,10 @@ El nombre viene del japonés *niwa* (jardín/árbol) y del guaraní *mirî* (peq
 
 ---
 
+## Versión actual: 1.6.0
+
+Incluye ajustes de cuidados y recordatorios masivos, filtro para mostrar árboles fallecidos y novedades al cambiar de versión. Consultá el [Changelog](Changelog) para ver el detalle.
+
 ## Primeros pasos
 
 📲 Accedé a la app desde [acá](https://emiees.github.io/niwamiri-bonsai/#/)
